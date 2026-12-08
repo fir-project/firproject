@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Documentation and technical notes from Fir.">
+  <title>Documentation — Fir</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="theme.js" defer></script>
+  <script
+    src="https://cdn.jsdelivr.net/npm/markdown-it@14.1.0/dist/markdown-it.min.js"
+    integrity="sha384-wLhprpjsmjc/XYIcF+LpMxd8yS1gss6jhevOp6F6zhiIoFK6AmHtm4bGKtehTani"
+    crossorigin="anonymous"
+    defer></script>
+  <script src="docs.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#document">Skip to documentation</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="index.html">Fir</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="docs.html" aria-current="page">Documentation</a></li>
+      </ul>
+      <button class="theme-toggle" type="button" aria-pressed="false">Dark theme</button>
+    </nav>
+  </header>
+
+  <main id="main" class="docs-layout">
+    <aside class="explorer" aria-label="Documentation file explorer">
+      <details class="explorer-disclosure" open>
+        <summary>Documentation</summary>
+        <nav id="file-tree" aria-label="Documentation files">
+          <ul>
+            <li><a href="#/index.md" data-doc="index.md">Welcome</a></li>
+            <li>
+              <details open>
+                <summary>Project</summary>
+                <ul>
+                  <li><a href="#/project-status.md" data-doc="project-status.md">Project status</a></li>
+                  <li><a href="#/infinite.md" data-doc="infinite.md">Infinite window manager</a></li>
+                </ul>
+              </details>
+            </li>
+          </ul>
+        </nav>
+      </details>
+    </aside>
+
+    <article id="document" class="markdown-body" aria-live="polite" aria-busy="true">
+      <p class="metadata">Loading documentation…</p>
+    </article>
+  </main>
+</body>
+</html>
