@@ -1,5 +1,7 @@
 # Infinite window manager
 
+[src](https://github.com/sxlar333/infinitie.git)
+
 Infinite is a lightweight Wayland window manager written in C, using dwindle tiling, like Hyprland. It is also intended to support an infinite desktop function, like the one seen in VXWM and DriftWM.
 
 ## Configuration
