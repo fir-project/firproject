@@ -402,3 +402,31 @@ summary:focus-visible {
     min-height: 2.5rem;
   }
 }
+
+.not-found-page {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  background: #ffffff;
+  color: #111111;
+  font: 0.9rem/1.5 "Courier New", Courier, monospace, serif;
+  text-align: center;
+}
+
+.not-found {
+  padding: 1.5rem;
+}
+
+.not-found h1 {
+  margin: 0 0 0.6rem;
+  font: inherit;
+}
+
+.not-found-shrug {
+  margin: 0 0 0.6rem;
+  font: inherit;
+}
+
+.not-found p {
+  margin: 0;
+}
