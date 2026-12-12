@@ -1,7 +1,7 @@
 (() => {
   const tree = document.querySelector("#file-tree");
   const documentPane = document.querySelector("#document");
-  const allowedDocuments = new Set(["index.md", "project-status.md", "infinite.md"]);
+  const allowedDocuments = new Set(["index.md", "project-status.md", "infinitie.md"]);
   const markdown = window.markdownit
     ? window.markdownit({ html: false, breaks: false, linkify: false, typographer: false })
         .enable("table")
