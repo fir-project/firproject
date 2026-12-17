@@ -4,6 +4,16 @@
 
 Infinitie is a lightweight Wayland window manager written in C, using dwindle tiling, like Hyprland. It is also intended to support an infinite desktop function, like the one seen in VXWM and DriftWM.
 
+## Main Features
+
+- Dwindle (hyprland) Tiling
+- Floating windows with infinite desktop so you can pan around 
+- Multi Monitor Support (finally)
+- Double Borders 
+- Lua Configuration
+- Hot-reloading config (kinda, for some things it hotreloads)
+- good larping points cuz ts is niche 
+
 ## Configuration
 
 Infinitie is configured through the config.lua found in ~/.config/infinitie/config.lua
