@@ -6,4 +6,4 @@ Use the file explorer to browse project notes.
 
 ## Current state
 
-Fir does not yet produce a bootable release. See [project status](project-status.md) for what is planned, or read about the [Infinite window manager](infinite.md).
+Fir does not yet produce a bootable release. See [project status](project-status.md) for what is planned, or read about the [Infinitie window manager](infinitie.md).
